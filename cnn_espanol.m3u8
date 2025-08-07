@@ -1,0 +1,16 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:5
+#EXT-X-MEDIA-SEQUENCE:83605514
+#EXTINF:4.004,
+http://SMT-USR-EDGE01.sensa.com.ar/live/eds/CnnEspanol/live_cld/CnnEspanol-avc1_3000000=1-begin=3344220530721000-dur=40040000-seq=83605514.ts
+#EXTINF:4.004,
+http://SMT-USR-EDGE01.sensa.com.ar/live/eds/CnnEspanol/live_cld/CnnEspanol-avc1_3000000=1-begin=3344220570761000-dur=40040000-seq=83605515.ts
+#EXTINF:3.989,
+http://SMT-USR-EDGE01.sensa.com.ar/live/eds/CnnEspanol/live_cld/CnnEspanol-mp4a_128000_spa=2-begin=3344220610998109-dur=39893333-seq=83605516.ts
+#EXTINF:4.004,
+http://SMT-USR-EDGE01.sensa.com.ar/live/eds/CnnEspanol/live_cld/CnnEspanol-avc1_3000000=1-begin=3344220610801000-dur=40040000-seq=83605516.ts
+#EXTINF:4.011,
+http://SMT-USR-EDGE01.sensa.com.ar/live/eds/CnnEspanol/live_cld/CnnEspanol-mp4a_128000_spa=2-begin=3344220650891442-dur=40106668-seq=83605517.ts
+#EXTINF:4.004,
+http://SMT-USR-EDGE01.sensa.com.ar/live/eds/CnnEspanol/live_cld/CnnEspanol-avc1_3000000=1-begin=3344220650841000-dur=40040000-seq=83605517.ts
